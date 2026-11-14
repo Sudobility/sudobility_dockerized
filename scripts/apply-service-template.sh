@@ -10,7 +10,7 @@
 # substituting __PORT__ with that service's port.
 #
 # Each repo still keeps its own Dockerfile on disk — the shared CI
-# (johnqh/workflows) builds each repo from its own context — this just keeps
+# (Sudobility/workflows) builds each repo from its own context — this just keeps
 # those files generated from one template instead of edited by hand.
 #
 # Usage (run from anywhere inside the repo):
