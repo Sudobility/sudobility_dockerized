@@ -21,7 +21,7 @@ whisperly_api           8021
 mixr_api                6174
 mogulgame_api           8029
 raidr_agent_api         8038
-raidr_mcp_api           8040
+raidr_utcp_api           8040
 webgraph_api            8033
 music_api               8032
 raidr_api               8037
